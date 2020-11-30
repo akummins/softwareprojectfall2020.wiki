@@ -1,1 +1,1 @@
-#Welcome to They Python Mood Ring! 
+# Welcome to The Python Mood Ring! 
