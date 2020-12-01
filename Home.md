@@ -15,7 +15,7 @@ Once we decided on the final idea it was time to start putting it into code. We 
 
 __Screenshot of User View__  
 ![Python Mood Ring](https://github.com/akummins/softwareprojectfall2020/blob/master/Python%20Mood%20Ring.JPG)
-
+***
 We work very well doing partner coding where one of us is controlling the code while the other person comments and does research to help along. We have found this to work really well as we are both very collaborative and bounce ideas off each other all the time. Most of the coding was fairly easy as we did many exercises in our class that were similar to the goals we wanted to achieve, but we did hit many roadblocks with the APIs. It was difficult to find an API that suited the mood we were trying to compliment and documentation for each API was very different. Another challenge was how the code printed out in HTML from python. This caused formatting issues. Once we finished coding and started testing the app we quickly realized that we forgot to take into account what would happen if the mood was not distinguishable, basically having a high neutral tone rating. All we had to do to combat this was to create an else statement in the if statement for each mood that put those who were not distinguishable into a separate category, with an output that said that their emotions were too much to handle. A little humor there. Here is a list of the API’s we used for each mood and why we chose them:  
 1. Excited: [Taco Randomizer](https://github.com/evz/tacofancy-api) (provides a random recipe for a delicious taco)
      * We chose this API because we thought that when someone is in an excited mood they would want something productive and enjoyable. So what better thing than to make a new type of taco!?
