@@ -1,5 +1,6 @@
 # Welcome to The Python Mood Ring! 
-### See [GitHub Repository](https://github.com/akummins/softwareprojectfall2020) & [README](https://github.com/akummins/softwareprojectfall2020/blob/master/README.md)
+### See [GitHub Repository](https://github.com/akummins/softwareprojectfall2020) & [README](https://github.com/akummins/softwareprojectfall2020/blob/master/README.md)  
+### [View the App here](https://python-mood-ring.herokuapp.com/)
 ***
 Our website began with a strange coincidence of both Allyson and Blake both having similar ideas for the project. It must have been because we are both notebook and bullet journal gurus, that we decided we wanted to make a digital bullet journal for anyone to use. The idea of the bullet journal is very broad and has many features such as mood tracking, goal tracking, open ended writing, drawing, and much more. Because of the scope of the project we decided to narrow down to the mood tracking feature. Essentially, the idea was to allow people to go onto the website and record journal entries and their mood. The website would then store that information and provide a resource based on the person’s mood to enhance their day.   
 
